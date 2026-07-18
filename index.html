@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Happy Birthday Nishtha ❤️</title>
+
+<!-- Google Fonts -->
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&family=Cinzel:wght@700&family=Dancing+Script:wght@700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<!-- =======================================================
+BACKGROUND
+======================================================= -->
+
+<div id="stars"></div>
+
+<div id="particles"></div>
+
+<!-- =======================================================
+BOOT SCREEN
+======================================================= -->
+
+<section id="bootScreen">
+
+    <div class="bootCard">
+
+        <div class="bootHeart">
+            ❤️
+        </div>
+
+        <h1 class="bootTitle">
+
+            Birthday Surprise
+
+        </h1>
+
+        <p id="bootStatus">
+
+            Initializing...
+
+        </p>
+
+        <div class="loadingBar">
+
+            <div id="loadingFill"></div>
+
+        </div>
+
+        <div id="loadingPercent">
+
+            0%
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- =======================================================
+LANDING PAGE
+======================================================= -->
+
+<section id="landing" class="scene hidden">
+
+    <div class="glassCard">
+
+        <h2 id="line1"></h2>
+
+        <h2 id="line2"></h2>
+
+        <h1 id="name"></h1>
+
+        <button id="beginBtn">
+
+            ✨ Begin The Journey ✨
+
+        </button>
+
+    </div>
+
+</section>
+
+<!-- =======================================================
+HEARTBEAT + GIFT SCENE
+======================================================= -->
+
+<section id="giftScene" class="scene hidden">
+
+    <div id="giftBackgroundGlow"></div>
+
+    <div id="heartbeatIcon">
+
+        ❤️
+
+    </div>
+
+    <div id="giftContainer">
+
+        <div id="giftGlow"></div>
+
+        <div id="giftBox">
+
+            <div class="giftTop">
+
+                <div class="giftBowLeft"></div>
+
+                <div class="giftBowRight"></div>
+
+            </div>
+
+            <div class="giftBase"></div>
+
+            <div class="giftRibbonVertical"></div>
+
+            <div class="giftRibbonHorizontal"></div>
+
+        </div>
+
+        <p id="giftInstruction">
+
+            🎁 Click the Gift to Open Your Surprise
+
+        </p>
+
+    </div>
+
+</section>
+
+<!-- =======================================================
+BIRTHDAY SCENE
+======================================================= -->
+
+<section id="birthdayScene" class="scene hidden">
+
+    <canvas id="fireworksCanvas"></canvas>
+
+    <div id="confettiContainer"></div>
+
+    <div id="balloonContainer">
+
+        <div class="balloon red"></div>
+        <div class="balloon blue"></div>
+        <div class="balloon yellow"></div>
+        <div class="balloon pink"></div>
+        <div class="balloon green"></div>
+
+    </div>
+
+    <div id="birthdayContent">
+
+        <h1 id="birthdayTitle">
+
+            HAPPY BIRTHDAY
+
+        </h1>
+
+        <h2 id="birthdayName">
+
+            NISHTHA ❤️
+
+        </h2>
+
+        <p id="birthdaySubText">
+
+            May your smile always shine brighter than the stars ✨
+
+        </p>
+
+    </div>
+
+</section>
+
+<!-- =======================================================
+OUR JOURNEY
+======================================================= -->
+
+<section id="storyScene" class="scene hidden">
+
+    <div id="storyBackground"></div>
+
+    <div id="storyCard">
+
+        <h1 id="storyTitle">
+
+            ✨ Our Journey ✨
+
+        </h1>
+
+        <p id="storyText"></p>
+
+        <button id="storyNextBtn">
+
+            Continue ❤️
+
+        </button>
+
+    </div>
+
+</section>
+
+<!-- =======================================================
+PHOTO GALLERY
+======================================================= -->
+
+<section id="galleryScene" class="scene hidden">
+
+    <div class="galleryOverlay"></div>
+
+    <h1 class="galleryTitle">
+
+        📸 Beautiful Memories
+
+    </h1>
+
+    <div id="galleryFrame">
+
+        <img
+            id="galleryImage"
+            src="images/1..jpeg"
+            alt="Memory">
+
+    </div>
+
+    <p id="galleryCaption">
+
+        Every picture tells a beautiful story ❤️
+
+    </p>
+
+    <div class="galleryButtons">
+
+        <button id="prevPhoto">
+
+            ⬅ Previous
+
+        </button>
+
+        <button id="nextPhoto">
+
+            Next ➜
+
+        </button>
+
+    </div>
+
+</section>
+
+<!-- =======================================================
+LETTER
+======================================================= -->
+
+<section id="letterScene" class="scene hidden">
+
+    <div id="letterPaper">
+
+        <h1>
+
+            💌 A Letter For You
+
+        </h1>
+
+        <div id="letterContent">
+
+        </div>
+
+        <button id="letterNextBtn">
+
+            Final Surprise ❤️
+
+        </button>
+
+    </div>
+
+</section>
+
+<!-- =======================================================
+ENDING
+======================================================= -->
+
+<section id="endingScene" class="scene hidden">
+
+    <div id="endingGlow"></div>
+
+    <div id="endingContent">
+
+        <h1>
+
+            ❤️ Happy Birthday Nishtha ❤️
+
+        </h1>
+
+        <h2>
+
+            Stay Happy • Stay Blessed • Stay Chulbuli ✨
+
+        </h2>
+
+        <p>
+
+            Thank you for coming into my life.
+            Some people become memories,
+            but you became family.
+
+        </p>
+
+        <div class="heartCircle">
+
+            ❤️ ❤️ ❤️ ❤️ ❤️
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- =======================================================
+AUDIO
+======================================================= -->
+
+<audio id="introMusic" src="music/piano.mpeg" preload="auto"></audio>
+
+<audio id="heartbeatSound" src="music/heartbeat.mpeg" preload="auto"></audio>
+
+<audio id="fireworksSound" src="music/fireworks.mpeg" preload="auto"></audio>
+
+<audio id="birthdayMusic" src="music/happy-birthday.mpeg" preload="auto"></audio>
+
+<audio id="storyMusic" src="music/tu-muskuraye.mpeg" preload="auto"></audio>
+
+<audio id="galleryMusic" src="music/so-tarah.mpeg" preload="auto"></audio>
+
+<audio id="letterMusic" src="music/aarzu.mpeg" preload="auto"></audio>
+
+<!-- =======================================================
+FLOATING EFFECTS
+======================================================= -->
+
+<div id="floatingHearts"></div>
+
+<div id="sparkles"></div>
+
+<!-- =======================================================
+IMAGE PRELOADER
+======================================================= -->
+
+<div id="imagePreloader" style="display:none;">
+
+    <img src="images/1..jpeg" alt="">
+    <img src="images/2..jpeg" alt="">
+    <img src="images/3..jpeg" alt="">
+    <img src="images/4..jpeg" alt="">
+    <img src="images/5..jpeg" alt="">
+    <img src="images/6..jpeg" alt="">
+
+</div>
+
+<!-- =======================================================
+BACKGROUND MUSIC (OPTIONAL)
+======================================================= -->
+
+<audio id="bgMusic" loop preload="auto">
+    <source src="music/piano.mpeg" type="audio/mpeg">
+</audio>
+
+<!-- =======================================================
+SCRIPT
+======================================================= -->
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
